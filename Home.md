@@ -1,1 +1,3 @@
-Welcome to the Squeezebox_Controller wiki!
+See the [Squeezebox Controller forum][1] for documentation.
+
+[1]: http://forums.indigodomo.com/viewforum.php?f=140
